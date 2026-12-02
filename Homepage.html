@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#17130f">
+    <meta name="description" content="Order chicken, burgers, wraps, drinks and more from Chipz Inn. Open 24 hours near Mwembe Junction.">
+    <title>Chipz Inn | Good food, any hour</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Homepage.css">
+    <script src="Homepage.js" defer></script>
+</head>
+<body>
+    <div class="announcement">
+        <span class="open-dot"></span>
+        Open 24 hours, every day <span class="announcement-divider">·</span> Good food, whenever you need it
+    </div>
+
+    <header class="site-header">
+        <a class="brand" href="#" aria-label="Chipz Inn home">
+            <span class="brand-mark">C<span>!</span></span>
+            <span class="brand-name">chipz<span>inn</span></span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="#menu">Our menu</a>
+            <a href="#about">Why Chipz</a>
+            <a href="#location">Find us</a>
+        </nav>
+        <button class="cart-button" id="open-cart" type="button" aria-label="Open your basket">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 10.1a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.4L22 8H6M10 20a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm8 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"/></svg>
+            <span class="cart-label">Your order</span>
+            <span class="cart-count" id="cart-count">0</span>
+        </button>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <span class="eyebrow"><span class="eyebrow-line"></span> MWEMBE JUNCTION · OPEN 24/7</span>
+                <h1 id="hero-title">Cravings don’t<br>watch the <span>clock.</span></h1>
+                <p>Hot chicken, loaded burgers and all your favourites. Made fresh and ready whenever you are.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#menu">Explore the menu <span aria-hidden="true">↗</span></a>
+                    <a class="text-link" href="#location">Come find us <span aria-hidden="true">↓</span></a>
+                </div>
+                <div class="hero-note">
+                    <span class="mini-stars" aria-hidden="true">★★★★★</span>
+                    <span>Freshly made. Always satisfying.</span>
+                </div>
+            </div>
+            <div class="hero-visual" aria-label="Crispy chicken and fries">
+                <div class="hero-orbit orbit-one"></div>
+                <div class="hero-orbit orbit-two"></div>
+                <div class="hero-photo"></div>
+                <div class="hero-sticker"><span>GOOD<br>FOOD</span><strong>24/7</strong></div>
+                <div class="hero-caption"><span class="caption-dot"></span> YOUR NEXT FAVOURITE IS HERE</div>
+            </div>
+            <div class="hero-bottom">
+                <span>01 — ALWAYS ON</span><span>GOOD MOOD, GREAT FOOD</span><span>SCROLL TO EXPLORE ↓</span>
+            </div>
+        </section>
+
+        <section class="menu-section section-wrap" id="menu">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow dark-eyebrow"><span class="eyebrow-line"></span> MADE FOR YOUR MOMENT</span>
+                    <h2>Good things<br>are <span>on the menu.</span></h2>
+                </div>
+                <p>Quick bite or proper feast? Pick your favourites and we’ll get them ready.</p>
+            </div>
+            <div class="category-list" id="category-list" role="group" aria-label="Filter menu by category"></div>
+            <p class="menu-status" id="menu-status" role="status">Loading menu…</p>
+            <div class="menu-grid" id="menu-grid" aria-live="polite"></div>
+            <p class="menu-footnote">Prices are in KSh. Menu items and availability may vary.</p>
+        </section>
+
+        <section class="promise-section" id="about">
+            <div class="promise-image" role="img" aria-label="A freshly prepared meal served at Chipz Inn">
+                <div class="image-label">FRESH. HOT. JUST RIGHT.</div>
+            </div>
+            <div class="promise-copy">
+                <span class="eyebrow"><span class="eyebrow-line"></span> THE CHIPZ INN WAY</span>
+                <h2>Any hour is<br>a good hour<br>for <span>great food.</span></h2>
+                <p>Early start, late finish, or a snack somewhere in between — we’re here around the clock with the comfort food you love.</p>
+                <div class="promise-points">
+                    <div><span class="point-icon">✳</span><span><strong>Open 24 hours</strong><small>Every day of the week</small></span></div>
+                    <div><span class="point-icon">↗</span><span><strong>Order your way</strong><small>Dine in, pick up or get delivery</small></span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="location-section section-wrap" id="location">
+            <div class="location-copy">
+                <span class="eyebrow dark-eyebrow"><span class="eyebrow-line"></span> COME ON OVER</span>
+                <h2>Find us at<br><span>Mwembe Junction.</span></h2>
+                <p>Drop by any time — we’re open around the clock. Or order ahead and choose pickup or delivery at checkout.</p>
+                <a class="button button-dark" href="https://www.google.com/maps/search/?api=1&query=Mwembe+Junction" target="_blank" rel="noopener noreferrer">Open in Google Maps <span aria-hidden="true">↗</span></a>
+                <div class="location-hours"><span class="open-dot"></span><span><strong>Open 24 hours</strong><small>Monday – Sunday</small></span></div>
+            </div>
+            <div class="map-frame">
+                <iframe title="Map showing Mwembe Junction" src="https://maps.google.com/maps?q=Mwembe%20Junction&t=&z=15&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <span class="map-pin-label"><span class="map-pin">✦</span> CHIPZ INN · MWEMBE JUNCTION</span>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <a class="brand footer-brand" href="#" aria-label="Chipz Inn home">
+            <span class="brand-mark">C<span>!</span></span>
+            <span class="brand-name">chipz<span>inn</span></span>
+        </a>
+        <p>Made for good times — any time.</p>
+        <span>© <span id="current-year"></span> Chipz Inn</span>
+    </footer>
+
+    <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-labelledby="cart-title" aria-hidden="true">
+        <div class="drawer-header">
+            <div><span class="eyebrow dark-eyebrow">YOUR CHIPZ INN FAVOURITES</span><h2 id="cart-title">Your order<span>.</span></h2></div>
+            <button class="icon-button" id="close-cart" type="button" aria-label="Close basket">×</button>
+        </div>
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-empty" id="cart-empty">
+            <span class="empty-icon">＋</span>
+            <strong>Your basket’s taking a break.</strong>
+            <p>Pick something delicious from the menu to get started.</p>
+            <button class="button button-dark" id="browse-menu" type="button">Browse the menu</button>
+        </div>
+        <div class="cart-footer" id="cart-footer" hidden>
+            <div class="cart-total"><span>Subtotal</span><strong id="cart-subtotal">KSh 0</strong></div>
+            <p>Delivery charges, if applicable, are confirmed when you order.</p>
+            <button class="button button-primary checkout-button" id="checkout-button" type="button">Choose how to get it <span aria-hidden="true">→</span></button>
+        </div>
+    </aside>
+
+    <dialog class="checkout-dialog" id="checkout-dialog" aria-labelledby="checkout-title">
+        <form id="checkout-form">
+            <div class="dialog-heading">
+                <div><span class="eyebrow dark-eyebrow">ALMOST THERE</span><h2 id="checkout-title">How do you<br>want your <span>Chipz?</span></h2></div>
+                <button class="icon-button" id="close-checkout" type="button" aria-label="Close checkout">×</button>
+            </div>
+            <fieldset class="fulfilment-options">
+                <legend>Choose an option</legend>
+                <label class="fulfilment-card"><input type="radio" name="fulfilment" value="Pickup" checked><span class="option-icon">↗</span><span><strong>Pick up</strong><small>Collect from Mwembe Junction</small></span></label>
+                <label class="fulfilment-card"><input type="radio" name="fulfilment" value="Delivery"><span class="option-icon">⌁</span><span><strong>Delivery</strong><small>Bring the good stuff to you</small></span></label>
+            </fieldset>
+            <div class="form-fields">
+                <label>Your name<input name="customerName" autocomplete="name" placeholder="e.g. Alex" required></label>
+                <label>Phone number<input name="phone" type="tel" autocomplete="tel" placeholder="e.g. 07xx xxx xxx" required></label>
+                <label class="delivery-address" id="delivery-address" hidden>Delivery address<input name="address" autocomplete="street-address" placeholder="Estate, street and any helpful directions"></label>
+            </div>
+            <div class="checkout-total"><span>Order subtotal</span><strong id="checkout-subtotal">KSh 0</strong></div>
+            <p class="checkout-error" id="checkout-error" role="alert" hidden></p>
+            <button class="button button-primary checkout-button" type="submit">Review my order <span aria-hidden="true">→</span></button>
+            <p class="checkout-note">Your order will be saved for the Chipz Inn team. Payment is not processed online.</p>
+        </form>
+    </dialog>
+
+    <dialog class="confirmation-dialog" id="confirmation-dialog" aria-labelledby="confirmation-title">
+        <button class="icon-button confirmation-close" id="close-confirmation" type="button" aria-label="Close order summary">×</button>
+        <span class="confirmation-mark">✓</span>
+        <span class="eyebrow dark-eyebrow">ORDER SUMMARY</span>
+        <h2 id="confirmation-title">Thanks, <span id="confirmation-name"></span>!</h2>
+        <p id="confirmation-message"></p>
+        <div class="confirmation-order" id="confirmation-order"></div>
+        <button class="button button-dark checkout-button" id="done-button" type="button">Back to Chipz Inn</button>
+    </dialog>
+</body>
+</html>

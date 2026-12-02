@@ -1,0 +1,14 @@
+{
+  "name": "chipz-inn",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chipz Inn website and MySQL-backed ordering API",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "mysql2": "^3.14.1"
+  }
+}
